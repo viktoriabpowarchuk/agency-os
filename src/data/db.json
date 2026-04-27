@@ -1,0 +1,160 @@
+{
+  "squads": [
+    {
+      "id": "creative",
+      "name": "SQUAD X",
+      "members": [
+        "Viktória",
+        "Lara",
+        "Vinicius"
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "SQUAD Y",
+      "members": [
+        "Cainã",
+        "Maycon",
+        "Vitor"
+      ]
+    }
+  ],
+  "collaborators": [
+    {
+      "name": "Lara",
+      "id": "user_1"
+    },
+    {
+      "name": "Cainã",
+      "id": "user_2"
+    },
+    {
+      "name": "Maycon",
+      "id": "user_3"
+    },
+    {
+      "name": "Vinicius",
+      "id": "user_4"
+    },
+    {
+      "name": "Viktória",
+      "id": "user_5"
+    },
+    {
+      "name": "Vitor",
+      "id": "user_6"
+    }
+  ],
+  "clientSquads": {
+    "95423": "SQUAD X",
+    "95424": "SQUAD X",
+    "97575": "SQUAD X",
+    "114717": "SQUAD X",
+    "123501": "SQUAD X"
+  },
+  "clientStatuses": {
+    "79187": {
+      "isArchived": false
+    },
+    "79762": {
+      "isArchived": false
+    },
+    "80484": {
+      "isArchived": false
+    },
+    "88906": {
+      "isArchived": false
+    },
+    "88914": {
+      "isArchived": false
+    },
+    "95423": {
+      "healthScore": "risk",
+      "updatedAt": "2026-04-25T05:03:26.088Z",
+      "isArchived": false
+    },
+    "96718": {
+      "isArchived": false
+    },
+    "97576": {
+      "isArchived": false
+    },
+    "98228": {
+      "isArchived": false
+    },
+    "98987": {
+      "isArchived": false
+    },
+    "99321": {
+      "isArchived": false
+    },
+    "101352": {
+      "isArchived": false
+    },
+    "101366": {
+      "isArchived": false
+    },
+    "105024": {
+      "isArchived": false
+    },
+    "106341": {
+      "isArchived": false
+    },
+    "106657": {
+      "isArchived": false
+    },
+    "107463": {
+      "isArchived": false
+    },
+    "109475": {
+      "isArchived": false
+    },
+    "109598": {
+      "isArchived": false
+    },
+    "109849": {
+      "isArchived": false
+    },
+    "112016": {
+      "isArchived": false
+    },
+    "113282": {
+      "isArchived": false
+    },
+    "114717": {
+      "isArchived": false,
+      "updatedAt": "2026-04-25T05:03:30.083Z"
+    },
+    "114786": {
+      "isArchived": false
+    },
+    "116199": {
+      "isArchived": false
+    },
+    "116375": {
+      "isArchived": false
+    },
+    "120949": {
+      "isArchived": false
+    },
+    "121407": {
+      "isArchived": false
+    },
+    "123159": {
+      "isArchived": false
+    },
+    "123501": {
+      "healthScore": "attention",
+      "updatedAt": "2026-04-27T13:46:02.238Z"
+    },
+    "125666": {
+      "isArchived": false
+    },
+    "126013": {
+      "isArchived": false
+    },
+    "126576": {
+      "isArchived": false
+    }
+  }
+}
